@@ -19292,7 +19292,7 @@ THREE.ShaderChunk = {
 
 		"#endif"
 
-	].join('\n'),
+	].join("\n"),
 
 	logdepthbuf_fragment: [
 		"#if defined(USE_LOGDEPTHBUF) && defined(USE_LOGDEPTHBUF_EXT)",
