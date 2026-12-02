@@ -186,7 +186,7 @@ export class FaucetComponent {
         ]
       })
       const targetChainId = '11155111'
-      const currentChainId = String(provider.chain?.id)
+      const currentChainId = provider.chain != null ? String(provider.chain.id) : undefined
 
       if (provider && currentChainId !== targetChainId) {
         this.session = false
